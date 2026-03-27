@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  background: #011F2C;
+  color: #000000;
+  font-family: "";
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wrapper{
+  psoition: relative;
+}
+
